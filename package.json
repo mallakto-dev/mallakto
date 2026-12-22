@@ -12,33 +12,37 @@
     "lint:fix": "eslint . --fix"
   },
   "dependencies": {
-    "@nuxt/image": "^2.0.0",
-    "@pinia/nuxt": "^0.11.3",
-    "@sanity/image-url": "^2.0.3",
-    "libphonenumber-js": "^1.12.36",
-    "pinia": "^3.0.4",
+    "@nuxt/image": "^2.2.1",
+    "@pinia/nuxt": "^1.0.4",
+    "@sanity/image-url": "^2.2.0",
+    "libphonenumber-js": "^1.13.19",
+    "pinia": "^4.1.1",
     "pinia-plugin-persistedstate": "^4.7.1",
-    "vue": "3.5.28",
-    "vue-router": "4.6.4",
-    "vue3-toastify": "^0.2.8"
+    "vue": "^3.5.47",
+    "vue-router": "^5.7.3",
+    "vue3-toastify": "^0.2.9"
   },
   "devDependencies": {
     "@iconify-json/fa6-brands": "^1.2.6",
     "@iconify-json/fa6-solid": "^1.2.4",
-    "@nuxt/devtools": "^3.1.1",
-    "@nuxt/eslint": "^1.13.0",
-    "@nuxt/fonts": "^0.13.0",
-    "@nuxt/icon": "^2.2.1",
-    "@nuxtjs/html-validator": "2.1.0",
-    "@nuxtjs/robots": "^5.7.0",
-    "@nuxtjs/sanity": "^2.1.0",
-    "@nuxtjs/sitemap": "^7.6.0",
-    "@vueuse/core": "^14.2.0",
-    "@vueuse/nuxt": "^14.2.0",
-    "eslint": "^9.39.2",
-    "nuxt": "4.3.1",
+    "@nuxt/devtools": "^4.3.0",
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/fonts": "^1.2.2",
+    "@nuxt/icon": "^2.6.5",
+    "@nuxtjs/robots": "^7.3.1",
+    "@nuxtjs/sanity": "^2.5.0",
+    "@nuxtjs/sitemap": "^9.4.1",
+    "@vueuse/core": "^15.1.0",
+    "@vueuse/nuxt": "^15.1.0",
+    "eslint": "^10.17.0",
+    "nuxt": "^4.7.1",
     "sass": "^1.97.3",
     "typescript": "5.9.3",
-    "vue-tsc": "^3.2.4"
+    "vue-tsc": "^3.4.3"
+  },
+  "overrides": {
+    "@mapbox/node-pre-gyp": {
+      "tar": "^8.0.2"
+    }
   }
 }
